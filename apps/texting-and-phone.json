@@ -37,6 +37,14 @@
             "source": "https://github.com/signalapp/Signal-Android",
             "playstore": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
             "website": "https://signal.org"
+        },
+        {
+            "host": "GitHub",
+            "name": "yoio",
+            "description": "Brazilian rule-based chatbot with no AI or LLM that chats in Portuguese, learns from conversation, remembers context, and searches public sources to answer questions.",
+            "stars_link": "https://img.shields.io/github/stars/bitchballout/yoio-bot.svg?label=%E2%98%85&style=flat",
+            "source": "https://github.com/bitchballout/yoio-bot",
+            "website": "https://yoio.is-a.software"
         }
     ]
 }
